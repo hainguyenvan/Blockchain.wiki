@@ -82,6 +82,13 @@ Blockchain là một chuỗi (chain) chứa để chứa các block, mỗi một
 * Private chain thì nằm trong một tổ chức cá nhân. Chỉ những người có quyền mới có thể thêm các block và xác minh giao dịch
 
 ## Blockchain Use Case (Trường hợp sử dụng Blockchain)
+> Các trường hợp sử dụng Blockchain 
+
+## Bitcoin
+> Là một ứng dụng phổ biến nhất của Blockchain
+### What is Cryptocurrency ?
+* Tiền điện tử nó tương tự như tiền USD nhưng nó được thiết kế để trao đổi thông tin thông qua một trình được thực hiện bởi các nguyên tắc mật mã nhất định
+### What is Bitcoin ?
 
 ## Ref
 * https://www.guru99.com/blockchain-tutorial.html#1
