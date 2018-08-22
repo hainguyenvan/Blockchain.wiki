@@ -27,7 +27,13 @@ Kích thước tx: khoảng 250 bytes
 Phí được tính dựa trên kích thước của transaction
 ```
 * Sau khi transaction đã được bỏ vào block thì sẽ đếm xem đằng sau block đó có bao nhiêu block khác sau đó công thêm 1. Những block được gọi là an toàn thì nó thường sẽ có 6 người confirm (đằng sau nó có 6 block)
-* Trong hệ thống bitcoin thì nó sẽ không lưu số dư tài khoản. Để có thể tính ra được số dư tài khoản thì sẽ phải thống kê qua các transaction 
+* Trong hệ thống bitcoin thì nó sẽ không lưu số dư tài khoản. Để có thể tính ra được số dư tài khoản thì sẽ phải thống kê qua các transaction
+
+## Mining
+> Đã bao giờ bạn tự hỏi là quá trình mining trên blockchain được hoạt động như thế nào. Dưới đây là các mà tạo ra một block mới
+
+![](https://cdn-images-1.medium.com/max/800/1*S9Mv3bEQ7BcX12mX6LI_pQ.png)
+* Khi một block được thêm vào blockchain thì tất cả các miner sẽ bắt đầu lại việc tìm ra block mới (tát cả các miner cùng nhau miner một block)
 
 ## Ref
 * https://www.youtube.com/watch?v=rCP8UHqMRyQ
