@@ -32,3 +32,4 @@ Phí được tính dựa trên kích thước của transaction
 ## Ref
 * https://www.youtube.com/watch?v=rCP8UHqMRyQ
 * https://bitcoin.org/bitcoin.pdf
+* https://bitcoin.stackexchange.com/questions/32237/how-are-transactions-broadcast-to-the-rest-of-the-network
