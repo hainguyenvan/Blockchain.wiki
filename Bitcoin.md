@@ -33,7 +33,8 @@ Phí được tính dựa trên kích thước của transaction
 > Đã bao giờ bạn tự hỏi là quá trình mining trên blockchain được hoạt động như thế nào. Dưới đây là các mà tạo ra một block mới
 
 ![](https://cdn-images-1.medium.com/max/800/1*S9Mv3bEQ7BcX12mX6LI_pQ.png)
-* Khi một block được thêm vào blockchain thì tất cả các miner sẽ bắt đầu lại việc tìm ra block mới (tát cả các miner cùng nhau miner một block)
+* Khi một block được thêm vào blockchain thì tất cả các miner sẽ bắt đầu lại việc tìm ra block mới (tất cả các miner cùng nhau miner một block)
+* Khi một transaction được tạo ra thì nó sẽ đưa lên mạng và được lưu trữ tạm thời và transaction đó gọi là **unconfirm**. Trước khi transaction được broadcast nên mạng blockchain thì nó sẽ kiểm tra xem giao dịch này có hợp lệ không thì mới broadcast. Sau khi transaction được broadcast lên mạng thì các miner sẽ thực hiện việc đào (Đó là thực thi thuật toán PoW or PoS).Sau khi đào được block thì sẽ broadcast nó nên mạng blockchain và sẽ nhận được một số lượng coin
 
 ## Ref
 * https://www.youtube.com/watch?v=rCP8UHqMRyQ
