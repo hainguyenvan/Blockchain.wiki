@@ -53,3 +53,69 @@ contract sample2 {
 * private
 
 ### Function modifiers
+### The fallback function
+### Inheritance (Kế thừa trong solidity)
+### The super keyword
+>  Dùng để gọi đến phương thức của lớp cha
+### Abstract contracts
+### Libraries
+> Viết thành file các thư viện bên trong các hợp đồng
+### Returning multiple values
+> Solidity hỗ trợ trả về nhiều kiểu dữ liệu khác nhau trong một hàm
+```
+contract sample
+{
+   function a() return (int a, string c) 
+   { 
+      return (1, "ss");
+   }
+   function b() {
+      int A;
+      string memory B;
+      // A is 1 and B is "ss"
+      (A, B) = a();
+      // A is 1
+      (A,) = a();
+      // B is "ss"
+      (,B) = a();
+   }
+}
+```
+### Importing other Solidity source file
+> Solidity hỗ trợ chúng ta import source file
+```
+import "file-name"
+or
+import "file-name" as symbolName
+```
+### Globally available variables
+### Block and transaction properties
+* block.blockhash(uint blockNumber) returns (bytes32)
+* block.coinbase (address) - Địa chỉ của minner
+* block.difficulty
+* block.gaslimit
+* block.number
+* block.timestamp
+* msg.data
+* msg.gas
+* msg.sender
+* msg.sig
+* msg.value
+* now
+* tx.gasprice
+* tx.origin
+
+### Address type related
+* Address có 2 kiểu
+  * <address>.balance (uint256) - Blance of của địa chỉ
+  * <address>.send (uint 256 amount) return (bool) - Gửi amount của wei đến address, trả về false nếu bị fail
+### Contract related
+* this - Chính là hợp đồng hiện tại
+* selfdestruct (address recipient)
+### Ether units
+### Proof of existence, integrity, and ownership contract
+### Compiling and deploying contracts
+
+
+
+
