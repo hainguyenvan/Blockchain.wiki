@@ -35,3 +35,31 @@ $ trufle unbox pet-shop
 ```
 $ touch contracts/Voting.sol
 ```
+* Following theo code sau
+```
+pragma solidity 0.4.2
+
+contract Voting {
+  // Read/write candidate
+  string public candidate;
+  contructor () {
+    candidate = "Candidate 1";
+  }
+}
+```
+* Tạo file **2_deploy_contracts.js** để deploy smart contracts
+```
+$ touch migrations/2_deploy_contracts.js
+```
+* Following theo code sau trong file **migrations/2_deploy_contracts.js**
+```
+var Voting = artifacts.require("./Voting.sol");
+
+module.exports = function(deployer) {
+  deployer.deploy(Voting);
+};
+```
+* Chúng ta đã thêm một hợp đồng gọi là voting và bây giờ chúng ta sẽ deploy nó lên blockchain
+```
+$ truffle migrate
+```
