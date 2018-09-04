@@ -318,3 +318,11 @@ $(function () {
   });
 });
 ```
+* Build code
+```
+$ truffle migrate --reset
+```
+* Run
+```
+$ npm run dev
+```
