@@ -1,3 +1,6 @@
+*** Ethereum ***
+* https://medium.com/dltvn/ethereum-101-1-smart-contract-erc20-token-ico-vietnamese-97e3287ad7b9
+
 *** Heads or Tails ***
 * Setup ENV
 testrpc
