@@ -210,3 +210,65 @@ web3.eth.getTransactionReceipt(hash [,callback])
 ```
 Trả về receipt của một giao dịch
 
+## getTransactionCount
+```
+web3.eth.getTransactionCount(address [, defaultBlock] [, callback])
+```
+Trả về số giao dịch mà được gửi từ địa chỉ address
+### Example
+```
+web3.eth.getTransactionCount('0x0112').then(console.log);
+> 1
+```
+## sendTransaction
+```
+web3.eth.sendTransaction(transactionObject [, callback])
+```
+Dùng để gửi các transaction trong mạng
+### Example
+```
+// using the callback
+web3.eth.sendTransaction({
+    from: '0x01213323'
+    data: code // deploying a contract
+}, function (err, hash) {
+})
+
+// using the promise
+web3.eth.sendTransaction({
+  from: '0x001131331',
+  to: '0x08888',
+  value: '1000000000'
+}).then(function(receipt) {})
+```
+## sendSignedTransaction
+```
+web3.eth.sendSignedTransaction(signedTransactionData [, callback]);
+```
+Gửi giao dịch đã ký
+## sign
+```
+web3.eth.sign(dataToSign,address [,callback])
+```
+Sign lên dữ liệu
+## signTransaction
+```
+web3.eth.signTransaction(transactionObject, address [, callback])
+```
+Sử dụng hàm này để ký lên một giao dịch
+## call
+```
+web3.eth.call(callObject [, defaultBlock] [,callback])
+```
+* Một tin nhắn được gọi trong một block
+## estimateGas
+```
+web3.eth.estimateGas(callObject [, callback])
+```
+Thực thi một message or transaction và trả về tổng số gas đã sử dụng
+## getPastLogs
+## getWork
+## submitWork
+```
+web3.eth.submitWork(nonce, prowHash, digest, [callback])
+```
