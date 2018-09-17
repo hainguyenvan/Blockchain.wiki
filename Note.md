@@ -38,3 +38,7 @@ https://github.com/ethereum/wiki/wiki/Ethereum-Contract-ABI
 https://github.com/erdoganbavas/Heads-Tails-DApp
 https://medium.com/@erdoganbavas/a-simple-heads-or-tails-betting-dapp-on-private-ethereum-network-85b7148720ef
 https://medium.com/ethereum-dapp-builder/we-have-finished-the-development-of-betting-dapp-59211c5e7bc7
+
+
+## 101
+* https://media.consensys.net/the-purchase-and-sale-of-real-property-on-ethereum-55bdc289a7b5
