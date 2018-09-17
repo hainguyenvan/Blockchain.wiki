@@ -42,3 +42,4 @@ https://medium.com/ethereum-dapp-builder/we-have-finished-the-development-of-bet
 
 ## 101
 * https://media.consensys.net/the-purchase-and-sale-of-real-property-on-ethereum-55bdc289a7b5
+* https://media.consensys.net/@OpenLawOfficial
