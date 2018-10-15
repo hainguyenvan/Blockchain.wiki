@@ -18,3 +18,4 @@
 * https://www.hyperledger.org/resources/publications/scantrust-case-study
 ## Tài liệu tham khảo
 * Thế nào là hyperledger: https://kipalog.com/posts/Series-about-Hyperledger----Phan-1--Tim-hieu-chung-ve-Hyperledger
+* https://www.edureka.co/blog/hyperledger-vs-ethereum/
